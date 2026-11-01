@@ -128,13 +128,13 @@ function Home() {
 										label: "Open on Github",
 									},
 								],
-								stack: ["Vite", "React", "TailwindCSS", "TypeScript"],
+								stack: ["Vite", "React", "Tailwind", "TypeScript"],
 								time: 1659304800,
 								arrowPosition: 50,
 								description: dedent`
 									You’re looking at it right now. After building several websites using HTML, CSS, and
 									PHP, this project was my first deep dive into the world of modern web development,
-									using a tech stack including Vite, Typescript, React, and Tailwind CSS.
+									using a tech stack including Vite, Typescript, React, and Tailwind.
 								`,
 							},
 							{
@@ -146,12 +146,12 @@ function Home() {
 										label: "Open on Github",
 									},
 								],
-								stack: ["SvelteKit", "Supabase", "TailwindCSS", "TypeScript"],
+								stack: ["SvelteKit", "Supabase", "Tailwind", "TypeScript"],
 								time: 1707001200,
 								arrowPosition: 50,
 								description: dedent`
 									*Dishcovery* is a web app made for discovering new recipes with a Tinder-like swiping
-									experience. It was built using SvelteKit, Supabase and TailwindCSS. *Dishcovery* was created
+									experience. It was built using SvelteKit, Supabase and Tailwind. *Dishcovery* was created
 									as a team effort for the university module Advanced Web Development.
 								`,
 								extendedInfo: (
@@ -201,7 +201,7 @@ function Home() {
 										label: "Open on Github",
 									},
 								],
-								stack: ["TypeScript", "React", "Supabase", "TailwindCSS"],
+								stack: ["TypeScript", "React", "Supabase", "Tailwind"],
 								time: 1769900400,
 								arrowPosition: 100,
 								description: dedent`
@@ -307,7 +307,7 @@ function Home() {
 				<Skill title="Frontend Development" icon={faReact}>
 					{dedent`
 						I work with modern frameworks like **React** and **SvelteKit**, as well as vanilla **JavaScript**/**TypeScript**.
-						I build accessible, responsive interfaces using **TailwindCSS** and libraries like **shadcn/ui** and **Radix**.
+						I build accessible, responsive interfaces using **Tailwind** and libraries like **shadcn/ui** and **Radix**.
 					`}
 				</Skill>
 				<Skill title="Backend Development" icon={faServer}>
