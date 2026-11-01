@@ -3,8 +3,8 @@
 @plugin "@tailwindcss/forms";
 
 @theme {
-	--font-sans: "Roboto Flex Variable", sans-serif;
-	--font-mono: "Fira Code Variable", monospace;
+	--font-sans: "Geist Variable", sans-serif;
+	--font-mono: "Geist Mono Variable", monospace;
 
 	--color-primary: var(--color-neutral-900);
 	--color-secondary: var(--color-neutral-800);
